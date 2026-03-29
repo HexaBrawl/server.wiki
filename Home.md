@@ -45,3 +45,15 @@ Wir arbeiten mit feature branches und pull-request (https://www.atlassian.com/gi
 * **CI/CD:** GitHub Actions (Automated Build & Test)
 * **Code Quality:** SonarCloud Integration (Quality Gates)
 * **VCS:** Git (Feature-Branch Workflow)
+
+
+
+# Sprint 1 Erwartungshorizont
+* GitHub Projekte, CI-Pipelines, SonarCloud und Quality Gates sind angelegt.
+* Die Netzwerkkommunikation funktioniert grundlegend.
+* Erste Sketches für das App-UI sind erstellt.
+* Erste Kernkomponenten/-Activities der Spielarchitektur sind implementiert.
+* Die implementierte Logik ist getestet und erfüllt die SonarCloud Quality Gates.
+* Die in Sprint 1 erledigten Tasks/Stories sind im GitHub Board ersichtlich.
+* Die für Sprint 2 geplanten Tasks/Stories sind Projektmitgliedern zugeordnet.
+* .mailmap file im Projekt-Root Verzeichnis
