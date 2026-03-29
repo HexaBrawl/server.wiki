@@ -48,7 +48,7 @@ Wir arbeiten mit feature branches und pull-request (https://www.atlassian.com/gi
 
 
 
-# Sprint 1 Erwartungshorizont
+## Sprint 1 Erwartungshorizont
 * GitHub Projekte, CI-Pipelines, SonarCloud und Quality Gates sind angelegt.
 * Die Netzwerkkommunikation funktioniert grundlegend.
 * Erste Sketches für das App-UI sind erstellt.
