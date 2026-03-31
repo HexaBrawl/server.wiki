@@ -3,16 +3,16 @@
 Dies ist die zentrale Dokumentation für unser Software Engineering 2 Projekt. Hier findest du alle Informationen zum way of work, dem Tech-Stack und unserem Fortschritt.
 
 ### 🚀 Schnellzugriff
-*   **[Milestones übersicht](https://github.com/STEFANLEGAT2002/server/milestones)**  
+*   **[Milestones übersicht](https://github.com/HexaBrawl/server/milestones)**  
     *(Hier findest du unsere Milestones und Ziele für die Sprints)*
-*   **[Zum Scrum Board](https://github.com/users/STEFANLEGAT2002/projects/1)**  
+*   **[Zum Scrum Board](https://github.com/orgs/HexaBrawl/projects/1)**  
     *(Unser aktiver Arbeitsstatus und Ticket-Verwaltung)*
 
 
 ### 📦 Repositories
 Unser Projekt ist in ein **Frontend** (Android App) und ein **Backend** (Spring Boot Server) unterteilt:
-*   **Backend:** [stefanlegat2002/server](https://github.com/STEFANLEGAT2002/server)
-*   **Frontend:** [stefanlegat2002/client](https://github.com/STEFANLEGAT2002/app) 
+*   **Backend:** [HexaBrawl/server](https://github.com/HexaBrawl/server)
+*   **Frontend:** [HexaBrawl/app](https://github.com/HexaBrawl/app) 
 
 ### 💻 Way of work und Scrum-Rollen
 Wir arbeiten mit feature branches und pull-request (https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
