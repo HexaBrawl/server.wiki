@@ -58,8 +58,8 @@ Das Spiel wird auf Sechseckfeldern gespielt. Jedes Feld deiner Farbe generiert 1
 <img width="446" height="333" alt="image" src="https://github.com/user-attachments/assets/08364866-3121-4148-86a1-183dc9449746" /> 
 <img width="443" height="328" alt="image" src="https://github.com/user-attachments/assets/905a157d-46c2-4519-8537-c202eea3c28b" />
 <br>
-<img width="417" height="270" alt="image" src="https://github.com/user-attachments/assets/7a1567de-7c2b-42ec-91c7-02764cd50067" />
-<img width="468" height="275" alt="image" src="https://github.com/user-attachments/assets/f1cdf3a0-430a-4303-adca-bd62a43b3820" />
+<img width="417" height="300" alt="image" src="https://github.com/user-attachments/assets/7a1567de-7c2b-42ec-91c7-02764cd50067" />
+<img width="468" height="305" alt="image" src="https://github.com/user-attachments/assets/f1cdf3a0-430a-4303-adca-bd62a43b3820" />
 <br>
 <img width="480" height="285" alt="image" src="https://github.com/user-attachments/assets/7b8f2e42-f10e-47f4-ace2-3e885fed6d32" />
 
