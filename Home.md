@@ -43,7 +43,7 @@ Wir arbeiten mit feature branches und pull-request (https://www.atlassian.com/gi
 <br>
 <img width="280" height="100" alt="image" src="https://github.com/user-attachments/assets/46fa1a0a-9c0f-45f7-b00d-c6500f5503ff" />
 <img width="280" height="100" alt="image" src="https://github.com/user-attachments/assets/39e1d92b-88f0-454f-895c-40b381f05ad5" />
-<img width="260" height="200" alt="image" src="https://github.com/user-attachments/assets/f30b85cf-5bc5-42ab-ac64-95ff6c95f9a7" />
+<img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/f30b85cf-5bc5-42ab-ac64-95ff6c95f9a7" />
 <br>
 <br>
 
