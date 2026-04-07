@@ -36,15 +36,10 @@ Wir arbeiten mit feature branches und pull-request (https://www.atlassian.com/gi
 * **Architektur:** MVVM (Model-View-ViewModel)
 
 #### UI Skizzen
-* **Startbildschirm und Hauptmenü:
-<img width="155" height="300" alt="image" src="https://github.com/user-attachments/assets/a0f706c0-133d-49f6-8772-ded375b0a18f" />
-<img width="155" height="300" alt="image" src="https://github.com/user-attachments/assets/c3f8dc22-3319-42b2-9f39-e500b8e0e92a" />
-kkk
-
-<img width="155" height="300" alt="image" src="https://github.com/user-attachments/assets/bf55f725-df3b-42e5-ab14-865d01e99c4a" />
-
-
-
+| Startoberfläche | Hauptmenü | Kampf | Kampagne |
+| :---: | :---: | :---: | :---: |
+| <img width="155" height="300" alt="image" src="https://github.com/user-attachments/assets/a0f706c0-133d-49f6-8772-ded375b0a18f" /> | <img width="155" height="300" alt="image" src="https://github.com/user-attachments/assets/c3f8dc22-3319-42b2-9f39-e500b8e0e92a" /> | <img width="155" height="300" alt="image" src="https://github.com/user-attachments/assets/bf55f725-df3b-42e5-ab14-865d01e99c4a" /> | <img width="162" height="291" alt="image" src="https://github.com/user-attachments/assets/355ed9f8-4609-4113-8481-582ef2752497" /> |
+| <div align="left">Einstellungen:<br>- Musik<br>- Sprache: Deutsch, Englisch<br>Start-Button<br>Spiel schließen</div> | <div align="left">Informationen<br>Kämpfen<br>Kampagne</div> | <div align="left">Auswahl Bot – Spieler 1v1<br>Zufällige Map aus Kampagne</div> | <div align="left">ca. 30 Levels<br>Verschiedene Themes<br>z.B.:<br>- 1-10 Graslandschaft<br>- 11 - 20 Wasser<br>- 21 – 30 Lava |
 
 ### Backend (Server)
 * **Sprache:** Kotlin
