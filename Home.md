@@ -55,8 +55,8 @@ Wir arbeiten mit feature branches und pull-request (https://www.atlassian.com/gi
 
 Das Spiel wird auf Sechseckfeldern gespielt. Jedes Feld deiner Farbe generiert 1 Gold pro Runde.  Es gibt keine separaten Provinzen. Dein gesamtes Gold fließt in eine einzige Schatzkammer. Wird ein Gebietsteil von deinem Hauptzentrum abgeschnitten, wird er grau/inaktiv. Inaktive Gebiete bringen 0 Gold. Alle Truppen in abgeschnittenen Gebieten sterben sofort. Erst bei Wiederherstellung der Verbindung wird das Land wieder aktiv.
 
-<img width="456" height="343" alt="image" src="https://github.com/user-attachments/assets/08364866-3121-4148-86a1-183dc9449746" /> 
-<img width="453" height="338" alt="image" src="https://github.com/user-attachments/assets/905a157d-46c2-4519-8537-c202eea3c28b" />
+<img width="446" height="333" alt="image" src="https://github.com/user-attachments/assets/08364866-3121-4148-86a1-183dc9449746" /> 
+<img width="443" height="328" alt="image" src="https://github.com/user-attachments/assets/905a157d-46c2-4519-8537-c202eea3c28b" />
 <br>
 <img width="437" height="280" alt="image" src="https://github.com/user-attachments/assets/7a1567de-7c2b-42ec-91c7-02764cd50067" />
 <img width="488" height="285" alt="image" src="https://github.com/user-attachments/assets/f1cdf3a0-430a-4303-adca-bd62a43b3820" />
