@@ -35,6 +35,17 @@ Wir arbeiten mit feature branches und pull-request (https://www.atlassian.com/gi
 * **Networking:** WebSocket (STOMP)
 * **Architektur:** MVVM (Model-View-ViewModel)
 
+#### UI Skizzen
+* **Startbildschirm und Hauptmenü:
+<img width="155" height="300" alt="image" src="https://github.com/user-attachments/assets/a0f706c0-133d-49f6-8772-ded375b0a18f" />
+<img width="155" height="300" alt="image" src="https://github.com/user-attachments/assets/c3f8dc22-3319-42b2-9f39-e500b8e0e92a" />
+kkk
+
+<img width="155" height="300" alt="image" src="https://github.com/user-attachments/assets/bf55f725-df3b-42e5-ab14-865d01e99c4a" />
+
+
+
+
 ### Backend (Server)
 * **Sprache:** Kotlin
 * **Framework:** Spring Boot 3.x
