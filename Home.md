@@ -38,8 +38,34 @@ Wir arbeiten mit feature branches und pull-request (https://www.atlassian.com/gi
 #### UI Skizzen
 | Startoberfläche | Hauptmenü | Kampf | Kampagne |
 | :---: | :---: | :---: | :---: |
-| <img width="155" height="300" alt="image" src="https://github.com/user-attachments/assets/a0f706c0-133d-49f6-8772-ded375b0a18f" /> | <img width="155" height="300" alt="image" src="https://github.com/user-attachments/assets/c3f8dc22-3319-42b2-9f39-e500b8e0e92a" /> | <img width="155" height="300" alt="image" src="https://github.com/user-attachments/assets/bf55f725-df3b-42e5-ab14-865d01e99c4a" /> | <img width="162" height="291" alt="image" src="https://github.com/user-attachments/assets/355ed9f8-4609-4113-8481-582ef2752497" /> |
+| <img width="155" height="300" alt="image" src="https://github.com/user-attachments/assets/a0f706c0-133d-49f6-8772-ded375b0a18f" /> | <img width="155" height="300" alt="image" src="https://github.com/user-attachments/assets/c3f8dc22-3319-42b2-9f39-e500b8e0e92a" /> | <img width="155" height="300" alt="image" src="https://github.com/user-attachments/assets/bf55f725-df3b-42e5-ab14-865d01e99c4a" /> | <img width="155" height="300" alt="image" src="https://github.com/user-attachments/assets/355ed9f8-4609-4113-8481-582ef2752497" /> |
 | <div align="left">Einstellungen:<br>- Musik<br>- Sprache: Deutsch, Englisch<br>Start-Button<br>Spiel schließen</div> | <div align="left">Informationen<br>Kämpfen<br>Kampagne</div> | <div align="left">Auswahl Bot – Spieler 1v1<br>Zufällige Map aus Kampagne</div> | <div align="left">ca. 30 Levels<br>Verschiedene Themes<br>z.B.:<br>- 1-10 Graslandschaft<br>- 11 - 20 Wasser<br>- 21 – 30 Lava |
+<br>
+<img width="341" height="152" alt="image" src="https://github.com/user-attachments/assets/46fa1a0a-9c0f-45f7-b00d-c6500f5503ff" />
+<img width="332" height="147" alt="image" src="https://github.com/user-attachments/assets/39e1d92b-88f0-454f-895c-40b381f05ad5" />
+<img width="377" height="252" alt="image" src="https://github.com/user-attachments/assets/f30b85cf-5bc5-42ab-ac64-95ff6c95f9a7" />
+<br>
+<br>
+
+
+**Regeln:**
+
+<img width="496" height="373" alt="image" src="https://github.com/user-attachments/assets/7f37bc6c-8f3a-4a9b-87f9-cfc739f1bb15" />
+<img width="426" height="238" alt="image" src="https://github.com/user-attachments/assets/86a60179-6af1-4dc3-b6c7-e3df3a383a68" />
+
+Das Spiel wird auf Sechseckfeldern gespielt. Jedes Feld deiner Farbe generiert 1 Gold pro Runde.  Es gibt keine separaten Provinzen. Dein gesamtes Gold fließt in eine einzige Schatzkammer. Wird ein Gebietsteil von deinem Hauptzentrum abgeschnitten, wird er grau/inaktiv. Inaktive Gebiete bringen 0 Gold. Alle Truppen in abgeschnittenen Gebieten sterben sofort. Erst bei Wiederherstellung der Verbindung wird das Land wieder aktiv.
+
+<img width="456" height="343" alt="image" src="https://github.com/user-attachments/assets/08364866-3121-4148-86a1-183dc9449746" /> 
+<img width="453" height="338" alt="image" src="https://github.com/user-attachments/assets/905a157d-46c2-4519-8537-c202eea3c28b" />
+<br>
+<img width="437" height="280" alt="image" src="https://github.com/user-attachments/assets/7a1567de-7c2b-42ec-91c7-02764cd50067" />
+<img width="488" height="285" alt="image" src="https://github.com/user-attachments/assets/f1cdf3a0-430a-4303-adca-bd62a43b3820" />
+<br>
+<img width="480" height="285" alt="image" src="https://github.com/user-attachments/assets/7b8f2e42-f10e-47f4-ace2-3e885fed6d32" />
+
+> Die Bilder wurden mit Copilot-AI anhand des Erklärungstextes generiert, um die Regeln des Spiels besser darzustellen.
+
+* Link zum PDF: [Spielregeln](https://github.com/user-attachments/files/26545010/Spielregeln.pdf)
 
 ### Backend (Server)
 * **Sprache:** Kotlin
