@@ -77,6 +77,7 @@ Das Spiel wird auf Sechseckfeldern gespielt. Jedes Feld deiner Farbe generiert 1
 > Die Bilder wurden mit Copilot-AI anhand des Erklärungstextes generiert, um die Regeln des Spiels besser darzustellen.
 
 * Link zum PDF: [Spielregeln](https://github.com/user-attachments/files/26545010/Spielregeln.pdf)
+<br>
 
 ### Backend (Server)
 * **Sprache:** Kotlin
