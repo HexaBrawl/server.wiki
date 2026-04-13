@@ -91,6 +91,9 @@ Das Spiel wird auf Sechseckfeldern gespielt. Jedes Feld deiner Farbe generiert 1
 * **VCS:** Git (Feature-Branch Workflow)
 
 
+## Protokolle zu Teammeetings
+* **02.04 (DO)**: Überblick über unser Way of Work und das Wiki vorgestellt und Fortschritt besprochen.
+* **09.04 (DO)**: Die Vorgehensweise über die nächste Woche geplant und Probleme/Fragen besprochen.
 
 ## Sprint 1 Erwartungshorizont
 * GitHub Projekte, CI-Pipelines, SonarCloud und Quality Gates sind angelegt.
