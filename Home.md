@@ -145,8 +145,7 @@ Das Spiel wird auf Sechseckfeldern gespielt. Jedes Feld deiner Farbe generiert 1
 ### STOMP Endpoints (Client → Server)
 * **/app/join**
   - Client meldet sich an.
-  `Payload:
-  {
+  - Payload: `{
     "name": "string"
   }`
   - Response: Server schickt JoinResponse direkt an den Sender + broadcast /topic/game
@@ -197,25 +196,29 @@ Das Spiel wird auf Sechseckfeldern gespielt. Jedes Feld deiner Farbe generiert 1
   - Payload: ErrorMessage
 
   ---
-#### Spielablauf (Sequenz)
+### Spielablauf (Sequenz)
+```mermaid
+sequenceDiagram
+    participant C as Client
+    participant S as Server
 
-  Client                          Server
-    |                               |
-    |-- /app/join ----------------->|
-    |<-- /topic/game (WAITING) -----|
-    |                               |
-    |-- /app/start-game ----------->|  (wenn ≥2 Spieler)
-    |<-- /topic/game (RUNNING) -----|  (mit Startpositionen)
-    |                               |
-    |-- /app/move ---------------->|
-    |     (gültig)                  |
-    |<-- /topic/game (neuer State)--|
-    |                               |
-    |-- /app/move ---------------->|
-    |     (ungültig)                |
-    |<-- /queue/errors ------------|
-    |                               |
-    |<-- /topic/game (FINISHED) ---|  (Spielende)
+    C->>S: /app/join
+    S-->>C: /topic/game (WAITING)
+    
+    Note over C,S: wenn ≥2 Spieler
+    C->>S: /app/start-game
+    Note over S: mit Startpositionen
+    S-->>C: /topic/game (RUNNING)
+    
+    C->>S: /app/move (gültig)
+    S-->>C: /topic/game (neuer State)
+    
+    C->>S: /app/move (ungültig)
+    S-->>C: /queue/errors
+    
+    Note over S,C: Spielende
+    S-->>C: /topic/game (FINISHED)
+```
 
 ## Protokolle zu Teammeetings
 * **02.04 (DO)**: Überblick über unser Way of Work und das Wiki vorgestellt und Fortschritt besprochen.
