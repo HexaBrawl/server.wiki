@@ -97,36 +97,33 @@ Das Spiel wird auf Sechseckfeldern gespielt. Jedes Feld deiner Farbe generiert 1
 * **Produktion:** ws://se2-demo.aau.at:53216/websocket-example-broker
 
 ### Datenstrukturen
-**Player** {
+* **Player** `{
     "playerId": "string",
     "name": "string",
     "color": "string",
     "sessionId": "string"
-}
-
-* Repräsentiert einen verbundenen Spieler. color wird vom Server zugewiesen (z.B. "RED", "BLUE"). sessionId ist die WebSocket-Session — intern, kommt nicht zum Client.
+}`
+  - Repräsentiert einen verbundenen Spieler. color wird vom Server zugewiesen (z.B. "RED", "BLUE"). sessionId ist die WebSocket-Session — intern, kommt nicht zum Client.
 
   ---
-**GameUnit** {
+* **GameUnit** `{
     "unitId": "string",
     "playerId": "string",
     "hexX": "int",
     "hexY": "int",
     "type": "string"
-  }
-
-* Eine Einheit auf dem Spielfeld. hexX/hexY sind Offset-Koordinaten des Hexagon-Grids. type z.B. "SOLDIER".
+  }`
+  - Eine Einheit auf dem Spielfeld. hexX/hexY sind Offset-Koordinaten des Hexagon-Grids. type z.B. "SOLDIER".
 
   ---
-**GameState** {
+* **GameState** `{
     "players": ["Player"],
     "units": ["GameUnit"],
     "currentTurnPlayerId": "string",
     "turnNumber": "int",
     "phase": "string"
-  }
-
-* Der komplette Spielzustand. phase ist WAITING (noch nicht alle Spieler), RUNNING (Spiel läuft) oder FINISHED. Wird bei jeder Änderung an alle Clients gebroadcastet.
+  }`
+  - Der komplette Spielzustand. phase ist WAITING (noch nicht alle Spieler), RUNNING (Spiel läuft) oder FINISHED. Wird bei jeder Änderung an alle Clients gebroadcastet.
 
   ---
 * **Move** `{
@@ -135,7 +132,6 @@ Das Spiel wird auf Sechseckfeldern gespielt. Jedes Feld deiner Farbe generiert 1
     "toX": "int",
     "toY": "int"
   }`
-
   - Eine Bewegungsanfrage vom Client. Server validiert ob der Zug erlaubt ist.
 
   ---
@@ -143,80 +139,65 @@ Das Spiel wird auf Sechseckfeldern gespielt. Jedes Feld deiner Farbe generiert 1
     "errorCode": "string",
     "message": "string"
   }`
-
   - Fehlermeldung — wird nur an den Sender geschickt, nicht gebroadcastet. errorCode z.B. NOT_YOUR_TURN, INVALID_MOVE, GAME_FULL.
 
   ---
-#### STOMP Endpoints (Client → Server)
+### STOMP Endpoints (Client → Server)
 * **/app/join**
   - Client meldet sich an.
-
   `Payload:
   {
     "name": "string"
   }`
-
   - Response: Server schickt JoinResponse direkt an den Sender + broadcast /topic/game
 
   ---
 * **/app/init**
-
   - Client fordert den aktuellen GameState an (z.B. nach Reconnect).
-
   - Payload: leer ("")
   - Response: Server schickt aktuellen GameState an /topic/game
 
   ---
 * **/app/move**
-
   - Client sendet einen Zug.
-
   - Payload: Move-Objekt
   - Response (gültig): Broadcast GameState an /topic/game
   - Response (ungültig): ErrorMessage an /queue/errors (nur an Sender)
 
   ---
 * **/app/start-game**
-
   - Host startet die Partie (mind. 2 Spieler müssen verbunden sein).
-
   - Payload: leer
   - Response: Broadcast an /topic/game mit phase: "RUNNING" + Startpositionen der Units
 
   ---
-  Topics (Server → Client)
+#### Topics (Server → Client)
 
-  /topic/game
-
-  Hauptkanal. Wird gebroadcastet bei:
-  - Spieler joint/disconnected
-  - Spielstart
-  - Zug wurde ausgeführt
-  - Spielende
-
-  Payload: GameState
+* **/topic/game**
+  - Hauptkanal. Wird gebroadcastet bei:
+    - Spieler joint/disconnected
+    - Spielstart
+    - Zug wurde ausgeführt
+    - Spielende
+  - Payload: GameState
 
   ---
-  /topic/player-joined
-
-  Kurze Benachrichtigung wenn ein neuer Spieler joint.
-
-  Payload:
-  {
+* **/topic/player-joined**
+  - Kurze Benachrichtigung wenn ein neuer Spieler joint.
+  - Payload:
+  `{
     "playerId": "string",
     "name": "string",
     "color": "string"
-  }
+  }`
 
   ---
-  /queue/errors
-
-  Fehlermeldungen — nur an den Sender, nicht an alle.
-
-  Payload: ErrorMessage
+* **/queue/errors**
+  - Fehlermeldungen — nur an den Sender, nicht an alle.
+  - Payload: ErrorMessage
 
   ---
-  Spielablauf (Sequenz)
+#### Spielablauf (Sequenz)
 
   Client                          Server
     |                               |
