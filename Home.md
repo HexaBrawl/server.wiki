@@ -129,59 +129,59 @@ Das Spiel wird auf Sechseckfeldern gespielt. Jedes Feld deiner Farbe generiert 1
 * Der komplette Spielzustand. phase ist WAITING (noch nicht alle Spieler), RUNNING (Spiel läuft) oder FINISHED. Wird bei jeder Änderung an alle Clients gebroadcastet.
 
   ---
-**Move** {
+* **Move** `{
     "playerId": "string",
     "unitId": "string",
     "toX": "int",
     "toY": "int"
-  }
+  }`
 
-* Eine Bewegungsanfrage vom Client. Server validiert ob der Zug erlaubt ist.
+  - Eine Bewegungsanfrage vom Client. Server validiert ob der Zug erlaubt ist.
 
   ---
-**ErrorMessage** {
+* **ErrorMessage** `{
     "errorCode": "string",
     "message": "string"
-  }
+  }`
 
-* Fehlermeldung — wird nur an den Sender geschickt, nicht gebroadcastet. errorCode z.B. NOT_YOUR_TURN, INVALID_MOVE, GAME_FULL.
+  - Fehlermeldung — wird nur an den Sender geschickt, nicht gebroadcastet. errorCode z.B. NOT_YOUR_TURN, INVALID_MOVE, GAME_FULL.
 
   ---
 #### STOMP Endpoints (Client → Server)
-**/app/join**
-* Client meldet sich an.
+* **/app/join**
+  - Client meldet sich an.
 
   `Payload:
   {
     "name": "string"
   }`
 
-* Response: Server schickt JoinResponse direkt an den Sender + broadcast /topic/game
+  - Response: Server schickt JoinResponse direkt an den Sender + broadcast /topic/game
 
   ---
-  /app/init
+* **/app/init**
 
-  Client fordert den aktuellen GameState an (z.B. nach Reconnect).
+  - Client fordert den aktuellen GameState an (z.B. nach Reconnect).
 
-  Payload: leer ("")
-  Response: Server schickt aktuellen GameState an /topic/game
-
-  ---
-  /app/move
-
-  Client sendet einen Zug.
-
-  Payload: Move-Objekt
-  Response (gültig): Broadcast GameState an /topic/game
-  Response (ungültig): ErrorMessage an /queue/errors (nur an Sender)
+  - Payload: leer ("")
+  - Response: Server schickt aktuellen GameState an /topic/game
 
   ---
-  /app/start-game
+* **/app/move**
 
-  Host startet die Partie (mind. 2 Spieler müssen verbunden sein).
+  - Client sendet einen Zug.
 
-  Payload: leer
-  Response: Broadcast an /topic/game mit phase: "RUNNING" + Startpositionen der Units
+  - Payload: Move-Objekt
+  - Response (gültig): Broadcast GameState an /topic/game
+  - Response (ungültig): ErrorMessage an /queue/errors (nur an Sender)
+
+  ---
+* **/app/start-game**
+
+  - Host startet die Partie (mind. 2 Spieler müssen verbunden sein).
+
+  - Payload: leer
+  - Response: Broadcast an /topic/game mit phase: "RUNNING" + Startpositionen der Units
 
   ---
   Topics (Server → Client)
