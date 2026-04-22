@@ -163,11 +163,7 @@ Das Spiel wird auf Sechseckfeldern gespielt. Jedes Feld deiner Farbe generiert 1
   - Response (gültig): Broadcast GameState an /topic/game
   - Response (ungültig): ErrorMessage an /queue/errors (nur an Sender)
 
-  ---
-* **/app/start-game**
-  - Host startet die Partie (mind. 2 Spieler müssen verbunden sein).
-  - Payload: leer
-  - Response: Broadcast an /topic/game mit phase: "RUNNING" + Startpositionen der Units
+
 
   ---
 #### Topics (Server → Client)
@@ -181,14 +177,6 @@ Das Spiel wird auf Sechseckfeldern gespielt. Jedes Feld deiner Farbe generiert 1
   - Payload: GameState
 
   ---
-* **/topic/player-joined**
-  - Kurze Benachrichtigung wenn ein neuer Spieler joint.
-  - Payload:
-  `{
-    "playerId": "string",
-    "name": "string",
-    "color": "string"
-  }`
 
   ---
 * **/queue/errors**
@@ -199,25 +187,28 @@ Das Spiel wird auf Sechseckfeldern gespielt. Jedes Feld deiner Farbe generiert 1
 ### Spielablauf (Sequenz)
 ```mermaid
 sequenceDiagram
-    participant C as Client
-    participant S as Server
+     participant C1 as Client 1
+      participant S as Server
+      participant C2 as Client 2
 
-    C->>S: /app/join
-    S-->>C: /topic/game (WAITING)
-    
-    Note over C,S: wenn ≥2 Spieler
-    C->>S: /app/start-game
-    Note over S: mit Startpositionen
-    S-->>C: /topic/game (RUNNING)
-    
-    C->>S: /app/move (gültig)
-    S-->>C: /topic/game (neuer State)
-    
-    C->>S: /app/move (ungültig)
-    S-->>C: /queue/errors
-    
-    Note over S,C: Spielende
-    S-->>C: /topic/game (FINISHED)
+      C1->>S: /app/join
+      S-->>C1: /topic/game (WAITING)
+
+      C2->>S: /app/join
+      Note over S: 2 Spieler → automatischer Start
+      S-->>C1: /topic/game (RUNNING)
+      S-->>C2: /topic/game (RUNNING)
+
+      C1->>S: /app/move (gültig)
+      S-->>C1: /topic/game (neuer State)
+      S-->>C2: /topic/game (neuer State)
+
+      C1->>S: /app/move (ungültig)
+      S-->>C1: /queue/errors
+
+      Note over C1,C2: Spielende
+      S-->>C1: /topic/game (FINISHED)
+      S-->>C2: /topic/game (FINISHED)
 ```
 
 ## Protokolle zu Teammeetings
