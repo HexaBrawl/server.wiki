@@ -38,12 +38,9 @@ Wir arbeiten mit feature branches und pull-request (https://www.atlassian.com/gi
 #### UI Skizzen
 | Startoberfläche | Hauptmenü | Kampf | Kampagne |
 | :---: | :---: | :---: | :---: |
-| <img width="155" height="300" alt="image" src="https://github.com/user-attachments/assets/a0f706c0-133d-49f6-8772-ded375b0a18f" /> | <img width="155" height="300" alt="image" src="https://github.com/user-attachments/assets/c3f8dc22-3319-42b2-9f39-e500b8e0e92a" /> | <img width="155" height="300" alt="image" src="https://github.com/user-attachments/assets/bf55f725-df3b-42e5-ab14-865d01e99c4a" /> | <img width="155" height="300" alt="image" src="https://github.com/user-attachments/assets/355ed9f8-4609-4113-8481-582ef2752497" /> |
+| <img width="175" height="500" alt="Screenshot 2026-05-20 140138" src="https://github.com/user-attachments/assets/e9694ddd-1b8a-478d-9a45-1e63a9c7f9e4" /> | <img width="175" height="500" alt="Screenshot 2026-05-20 140207" src="https://github.com/user-attachments/assets/56245a9e-cbda-407c-b657-242aa7c7df40" /> | <img width="175" height="500" alt="Screenshot 2026-05-20 140245" src="https://github.com/user-attachments/assets/8c8f1835-7c5b-4ab1-8207-90bf4408df9f" /> | <img width="175" height="500" alt="Screenshot 2026-05-20 140325" src="https://github.com/user-attachments/assets/bec31e92-222f-40be-bd88-eaf728d8497e" /> 
 | <div align="left">Einstellungen:<br>- Musik<br>- Sprache: Deutsch, Englisch<br>Start-Button<br>Spiel schließen</div> | <div align="left">Informationen<br>Kämpfen<br>Kampagne</div> | <div align="left">Auswahl Bot – Spieler 1v1<br>Zufällige Map aus Kampagne</div> | <div align="left">ca. 30 Levels<br>Verschiedene Themes<br>z.B.:<br>- 1-10 Graslandschaft<br>- 11 - 20 Wasser<br>- 21 – 30 Lava |
 <br>
-<p align="center">
-<img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/f30b85cf-5bc5-42ab-ac64-95ff6c95f9a7" />
-</p>
 <br>
 <br>
 
