@@ -76,17 +76,27 @@ Erst bei Wiederherstellung der Verbindung wird das Land wieder aktiv.
 * **Framework:** Spring Boot 3.x
 * **Echtzeit:** Spring WebSocket (STOMP Broker)
 * **Datenbank:** PostgreSQL (Spring Data JPA)
+<br>
+
+### 📡 Netzwerkprotokoll
+* [NETWORK_PROTOCOL.md](https://github.com/user-attachments/files/28094010/NETWORK_PROTOCOL.md)
+
+<br>
 
 ### DevOps & Quality
 * **CI/CD:** GitHub Actions (Automated Build & Test)
 * **Code Quality:** SonarCloud Integration (Quality Gates)
 * **VCS:** Git (Feature-Branch Workflow)
 
+<br>
+
 ### WebSocket Verbindung
 * **Endpoint:** ws://<server>/websocket-example-broker
 * **Protokoll:** STOMP über WebSocket
 * **Lokal (Emulator):** ws://10.0.2.2:8080/websocket-example-broker
 * **Produktion:** ws://se2-demo.aau.at:53216/websocket-example-broker
+
+<br>
 
 ### Datenstrukturen
 * **Player** `{
@@ -133,6 +143,8 @@ Erst bei Wiederherstellung der Verbindung wird das Land wieder aktiv.
   }`
   - Fehlermeldung — wird nur an den Sender geschickt, nicht gebroadcastet. errorCode z.B. NOT_YOUR_TURN, INVALID_MOVE, GAME_FULL.
 
+<br>
+
   ---
 ### STOMP Endpoints (Client → Server)
 * **/app/join**
@@ -156,7 +168,6 @@ Erst bei Wiederherstellung der Verbindung wird das Land wieder aktiv.
   - Response (ungültig): ErrorMessage an /queue/errors (nur an Sender)
 
 
-
   ---
 #### Topics (Server → Client)
 
@@ -174,6 +185,8 @@ Erst bei Wiederherstellung der Verbindung wird das Land wieder aktiv.
 * **/queue/errors**
   - Fehlermeldungen — nur an den Sender, nicht an alle.
   - Payload: ErrorMessage
+
+<br>
 
   ---
 ### Spielablauf (Sequenz)
@@ -206,6 +219,8 @@ sequenceDiagram
 ## Protokolle zu Teammeetings
 * **02.04 (DO)**: Überblick über unser Way of Work und das Wiki vorgestellt und Fortschritt besprochen.
 * **09.04 (DO)**: Die Vorgehensweise über die nächste Woche geplant und Probleme/Fragen besprochen.
+
+<br>
 
 ## Sprint 1 Erwartungshorizont
 * GitHub Projekte, CI-Pipelines, SonarCloud und Quality Gates sind angelegt.
