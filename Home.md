@@ -41,9 +41,6 @@ Wir arbeiten mit feature branches und pull-request (https://www.atlassian.com/gi
 | <img width="175" height="500" alt="Screenshot 2026-05-20 140138" src="https://github.com/user-attachments/assets/e9694ddd-1b8a-478d-9a45-1e63a9c7f9e4" /> | <img width="175" height="500" alt="Screenshot 2026-05-20 140207" src="https://github.com/user-attachments/assets/56245a9e-cbda-407c-b657-242aa7c7df40" /> | <img width="175" height="500" alt="Screenshot 2026-05-20 140245" src="https://github.com/user-attachments/assets/8c8f1835-7c5b-4ab1-8207-90bf4408df9f" /> | <img width="175" height="500" alt="Screenshot 2026-05-20 140325" src="https://github.com/user-attachments/assets/bec31e92-222f-40be-bd88-eaf728d8497e" /> 
 | <div align="left">Einstellungen:<br>- Musik<br>- Sprache: Deutsch, Englisch<br>Start-Button<br>Spiel schließen</div> | <div align="left">Informationen<br>Auswahl Mehrspielermodus</div> | <div align="left">Auswahl Spielbeitritt</div> | <div align="left">Farbe auswählen<br>Name ändern<br>Bereit drücken |
 <br>
-<br>
-<br>
-
 
 
 ## Regeln
