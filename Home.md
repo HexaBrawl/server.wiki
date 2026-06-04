@@ -76,7 +76,8 @@ Erst bei Wiederherstellung der Verbindung wird das Land wieder aktiv.
 <br>
 
 ### 📡 Netzwerkprotokoll
-* [NETWORK_PROTOCOL.md](https://github.com/user-attachments/files/28094010/NETWORK_PROTOCOL.md)
+* **[Netzwerkprotokoll](https://github.com/HexaBrawl/server/wiki/Netzwerkprotokoll)**  
+  *(STOMP/WebSocket Kommunikation zwischen Client und Server)*
 
 <br>
 
