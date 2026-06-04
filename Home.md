@@ -213,19 +213,3 @@ sequenceDiagram
       S-->>C1: /topic/game (FINISHED)
       S-->>C2: /topic/game (FINISHED)
 ```
-
-## Protokolle zu Teammeetings
-* **02.04 (DO)**: Überblick über unser Way of Work und das Wiki vorgestellt und Fortschritt besprochen.
-* **09.04 (DO)**: Die Vorgehensweise über die nächste Woche geplant und Probleme/Fragen besprochen.
-
-<br>
-
-## Sprint 1 Erwartungshorizont
-* GitHub Projekte, CI-Pipelines, SonarCloud und Quality Gates sind angelegt.
-* Die Netzwerkkommunikation funktioniert grundlegend.
-* Erste Sketches für das App-UI sind erstellt.
-* Erste Kernkomponenten/-Activities der Spielarchitektur sind implementiert.
-* Die implementierte Logik ist getestet und erfüllt die SonarCloud Quality Gates.
-* Die in Sprint 1 erledigten Tasks/Stories sind im GitHub Board ersichtlich.
-* Die für Sprint 2 geplanten Tasks/Stories sind Projektmitgliedern zugeordnet.
-* .mailmap file im Projekt-Root Verzeichnis
