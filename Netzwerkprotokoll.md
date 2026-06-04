@@ -1,5 +1,3 @@
-<br>
-
 # HexaBrawl – Netzwerkprotokoll
 
 **Version:** 1.1
