@@ -42,32 +42,6 @@ Wir arbeiten mit feature branches und pull-request (https://www.atlassian.com/gi
 | <div align="left">Einstellungen:<br>- Musik<br>- Sprache: Deutsch, Englisch<br>Start-Button<br>Spiel schließen</div> | <div align="left">Informationen<br>Auswahl Mehrspielermodus</div> | <div align="left">Auswahl Spielbeitritt</div> | <div align="left">Farbe auswählen<br>Name ändern<br>Bereit drücken |
 <br>
 
-
-## Regeln
-
-| <img width="400" height="270" src="https://github.com/user-attachments/assets/7f37bc6c-8f3a-4a9b-87f9-cfc739f1bb15" /> | <img width="400" height="270" src="https://github.com/user-attachments/assets/86a60179-6af1-4dc3-b6c7-e3df3a383a68" /> |
-|---|---|
-
-Das Spiel wird auf Sechseckfeldern gespielt. Jedes Feld deiner Farbe generiert 1 Gold pro Runde.  
-Es gibt keine separaten Provinzen. Dein gesamtes Gold fließt in eine einzige Schatzkammer.  
-Wird ein Gebietsteil von deinem Hauptzentrum abgeschnitten, wird er grau/inaktiv.  
-Inaktive Gebiete bringen 0 Gold. Alle Truppen in abgeschnittenen Gebieten sterben sofort.  
-Erst bei Wiederherstellung der Verbindung wird das Land wieder aktiv.
-
-| <img width="400" height="270" src="https://github.com/user-attachments/assets/08364866-3121-4148-86a1-183dc9449746" /> | <img width="400" height="270" src="https://github.com/user-attachments/assets/905a157d-46c2-4519-8537-c202eea3c28b" /> |
-|---|---|
-
-| <img width="400" height="270" src="https://github.com/user-attachments/assets/7a1567de-7c2b-42ec-91c7-02764cd50067" /> | <img width="400" height="270" src="https://github.com/user-attachments/assets/f1cdf3a0-430a-4303-adca-bd62a43b3820" /> |
-|---|---|
-
-| <img width="400" height="270" src="https://github.com/user-attachments/assets/7b8f2e42-f10e-47f4-ace2-3e885fed6d32" /> |  |
-|---|---|
-
-> Die Bilder wurden mit Copilot-AI anhand des Erklärungstextes generiert, um die Regeln des Spiels besser darzustellen.
-
-* Link zum PDF: [Spielregeln](https://github.com/user-attachments/files/26545010/Spielregeln.pdf)
-<br>
-
 ### Backend (Server)
 * **Sprache:** Kotlin
 * **Framework:** Spring Boot 3.x
