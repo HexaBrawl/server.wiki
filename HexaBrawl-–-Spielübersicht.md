@@ -100,7 +100,7 @@ Kavallerie    →  schlägt  →  Bogenschütze
 ## 📜 Spielregeln
 
 ### Bewegung & Eroberung
-- Einheiten können sich pro Runde bis zu **3 Felder** weit bewegen
+- Einheiten können sich pro Runde bis zu **2 Felder** weit bewegen
 - Nur Randfelder des eigenen Gebiets können eingenommen werden
 
 ### Zugwechsel
