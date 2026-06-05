@@ -1,6 +1,6 @@
 # 🏰 HexaBrawl – Spielübersicht
 
-HexaBrawl ist ein rundenbasiertes Strategiespiel auf einem Sechseckgitter. Zwei Spieler kämpfen um die Vorherrschaft, indem sie ihre Truppen geschickt einsetzen, Territorien erobern und ihre Wirtschaft aufbauen. Jedes Feld deiner Farbe generiert Gold, das du in neue Einheiten und Farmen investieren kannst.
+HexaBrawl ist ein rundenbasiertes Strategiespiel auf einem Sechseckgitter. Zwei bis Vier Spieler kämpfen um die Vorherrschaft, indem sie ihre Truppen geschickt einsetzen, Territorien erobern und ihre Wirtschaft aufbauen. Jedes Feld deiner Farbe generiert Gold, das du in neue Einheiten und Farmen investieren kannst.
 
 ---
 
@@ -8,7 +8,6 @@ HexaBrawl ist ein rundenbasiertes Strategiespiel auf einem Sechseckgitter. Zwei 
 
 ### Spieler-Farben
 Jeder Spieler wählt eine Farbe: **Gelb**, **Rot**, **Blau** oder **Grün**.  
-Ein **Grabstein** entsteht wenn eine Einheit stirbt – er blockiert das Feld und kann nicht kämpfen.
 
 | Gelb | Rot | Blau | Grün |
 |---|---|---|---|
@@ -50,14 +49,14 @@ Kavallerie    →  schlägt  →  Bogenschütze
 
 ## 🏰 Territorium & Gold  
 Jedes Feld deiner Farbe generiert **+1 Gold** pro Runde.  
-Alle Einnahmen fließen in eine gemeinsame Schatzkammer.
+Alle Einnahmen fließen in deine Schatzkammer.
 
 ---
 
  ## ⚔️ Unterhalt der Armee  
 Eine Einheit zu kaufen kostet **5 Gold**,
 Jede Einheit kostet pro Runde auch Unterhalt.  
-Die erste Einheit kostet **3 Gold**, jede weitere immer ein Gold mehr.  
+Die erste Einheit verbraucht **3 Gold** pro Runde, jede weitere immer ein Gold mehr.  
 Beispiel:  
 **3 Einheiten = 3 + 4 + 5 = 12 Gold pro Runde**
 
@@ -78,7 +77,7 @@ Dein Gold wird auf **0** gesetzt und **alle Einheiten verwandeln sich in Grabste
 
 ## ⛔ Inaktive Gebiete  
 Wird ein Gebietsteil vom Hauptzentrum abgeschnitten, wird es **inaktiv**.  
-Inaktive Felder bringen **0 Gold** und **alle Truppen sterben sofort**.
+Inaktive Felder bringen **0 Gold** und **alle dortigen Truppen sterben sofort**.
 
 ---
 
@@ -104,25 +103,15 @@ und generiert wieder **+1 Gold pro Feld**.
 - Einheiten können sich pro Runde bis zu **2 Felder** weit bewegen
 - Nur Randfelder des eigenen Gebiets können eingenommen werden
 
-### Zugwechsel
-- Nach jedem gültigen Zug wechselt die Kontrolle automatisch zum anderen Spieler
-- Es gibt keine separate „Zug beenden"-Aktion
-
-### Bäume
-- Bäume breiten sich von selbst aus
-- Baumfelder generieren **kein Gold**
-- Ziehe eine Einheit darauf, um den Baum zu fällen
-
 ### Grabsteine
 Grabsteine entstehen wenn eine Einheit stirbt – durch:
-- Kampf  
 - Abschneiden vom Hauptzentrum  
 - Insolvenz
 
 ### Hauptzentrum
-- Jeder Spieler startet mit einem **Haus** als Basis
+- Jeder Spieler startet mit einer **Burg** als Basis
 - Das Hauptzentrum ist der Ankerpunkt aller aktiven Gebiete
 
 ### Schummelfunktion
 - Klickst du auf das Geschenk-Symbol, kannst du zufällig zwischen **+10 und -10 Gold** gewinnen oder verlieren
-- ⚠️ Vorsicht: Dein Gegner sieht deine Aktion!
+- ⚠️ Vorsicht: Dein Gegner sieht deine Aktion und kann es blind stehlen!
