@@ -42,48 +42,49 @@ Kavallerie    →  schlägt  →  Bogenschütze
 | Bogenschütze | Infanterie | Angreifer rückt vor |
 | Gleicher Typ | – | Beide werden entfernt |
 
-> ⚠️ Bei Gleichstand (gleicher Einheitentyp) sterben beide Einheiten sofort.
+ ⚠️ Bei Gleichstand (gleicher Einheitentyp) sterben beide Einheiten sofort.
 
 ---
 
 # 💰 Wirtschaft & Unterhalt
 
-> ## 🏰 Territorium & Gold  
-> Jedes Feld deiner Farbe generiert **+1 Gold** pro Runde.  
-> Alle Einnahmen fließen in eine gemeinsame Schatzkammer.
+## 🏰 Territorium & Gold  
+Jedes Feld deiner Farbe generiert **+1 Gold** pro Runde.  
+Alle Einnahmen fließen in eine gemeinsame Schatzkammer.
 
 ---
 
-> ## ⚔️ Unterhalt der Armee  
-> Jede Einheit kostet pro Runde Gold.  
-> Die erste Einheit kostet **3 Gold**, jede weitere **+1 Gold mehr**.  
-> Beispiel:  
-> **3 Einheiten = 3 + 4 + 5 = 12 Gold pro Runde**
+ ## ⚔️ Unterhalt der Armee  
+Eine Einheit zu kaufen kostet **5 Gold**,
+Jede Einheit kostet pro Runde auch Unterhalt.  
+Die erste Einheit kostet **3 Gold**, jede weitere immer ein Gold mehr.  
+Beispiel:  
+**3 Einheiten = 3 + 4 + 5 = 12 Gold pro Runde**
 
 ---
 
-> ## 🏚️ Farmen  
-> Farmen erhöhen dein Einkommen permanent um **+3 Gold** pro Runde.  
-> Jede weitere Farm kostet mehr:  
-> **1. Farm 10G · 2. Farm 11G · 3. Farm 12G · …**
+## 🏚️ Farmen  
+Farmen erhöhen dein Einkommen permanent um **+3 Gold** pro Runde.  
+Jede weitere Farm kostet mehr:  
+**1. Farm 10G · 2. Farm 11G · 3. Farm 12G · …**
 
 ---
 
-> ## 💀 Insolvenz  
-> Kannst du den Unterhalt nicht bezahlen, bist du insolvent.  
-> Dein Gold wird auf **0** gesetzt und **alle Einheiten verwandeln sich in Grabsteine**.
+## 💀 Insolvenz  
+Kannst du den Unterhalt nicht bezahlen, bist du insolvent.  
+Dein Gold wird auf **0** gesetzt und **alle Einheiten verwandeln sich in Grabsteine**.
 
 ---
 
-> ## ⛔ Inaktive Gebiete  
-> Wird ein Gebietsteil vom Hauptzentrum abgeschnitten, wird es **inaktiv**.  
-> Inaktive Felder bringen **0 Gold** und **alle Truppen sterben sofort**.
+## ⛔ Inaktive Gebiete  
+Wird ein Gebietsteil vom Hauptzentrum abgeschnitten, wird es **inaktiv**.  
+Inaktive Felder bringen **0 Gold** und **alle Truppen sterben sofort**.
 
 ---
 
-> ## 🔗 Verbindung erneuern  
-> Wird die Verbindung wiederhergestellt, wird das Gebiet **reaktiviert**  
-> und generiert wieder **+1 Gold pro Feld**.
+## 🔗 Verbindung erneuern  
+Wird die Verbindung wiederhergestellt, wird das Gebiet **reaktiviert**  
+und generiert wieder **+1 Gold pro Feld**.
 
 ---
 
