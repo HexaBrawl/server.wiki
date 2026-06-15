@@ -92,8 +92,8 @@ und generiert wieder **+1 Gold pro Feld**.
 | Karte | Beschreibung | Spieler | Bild |
 |---|---|---|---|
 | **Duel Valley** | Enges Tal mit zwei symmetrischen Seiten – perfekt für 1v1 Duelle | 2 | <img width="200" src="https://github.com/user-attachments/assets/644e76eb-d0ee-4f80-a1ed-9e6284bcfd30" /> |
-| **Triad Outpost** | Außenposten mit drei strategischen Kontrollpunkten | 2–3 | <img width="200" src="https://github.com/user-attachments/assets/8d6b72c7-c0ce-4d44-b598-e5980bf88f2e" /> |
-| **Battlefield Peaks** | Zerklüftetes Gebirge mit engen Pässen | 2–4 | <img width="200" src="https://github.com/user-attachments/assets/6952d987-c9cf-464e-897b-dd35451e400a" /> |
+| **Triad Outpost** | Außenposten mit drei strategischen Kontrollpunkten | 3 | <img width="200" src="https://github.com/user-attachments/assets/8d6b72c7-c0ce-4d44-b598-e5980bf88f2e" /> |
+| **Battlefield Peaks** | Zerklüftetes Gebirge mit engen Pässen | 4 | <img width="200" src="https://github.com/user-attachments/assets/6952d987-c9cf-464e-897b-dd35451e400a" /> |
 
 ---
 
